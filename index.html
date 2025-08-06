@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bundle Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="bundle-header">
+            <h1>Buy 3 and Save 30%</h1>
+        </header>
+
+        <div class="bundle-content">
+            <!-- Product Grid -->
+            <div class="products-grid">
+                <div class="product-card" data-product-id="1">
+                    <div class="product-image">
+                        <img src="assets/product-1.jpg" alt="Lounge Set">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Tie-Dye Lounge Set</h3>
+                        <p class="product-price">$150.00</p>
+                        <button class="add-to-bundle-btn" data-product='{"id": 1, "title": "Tie-Dye Lounge Set", "price": 150.00, "image": "assets/product-1.jpg"}'>
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-added">Added to Bundle </span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="2">
+                    <div class="product-image">
+                        <img src="assets/product-2.jpg" alt="Tracksuit">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Sunburst Tracksuit</h3>
+                        <p class="product-price">$150.00</p>
+                        <button class="add-to-bundle-btn" data-product='{"id": 2, "title": "Sunburst Tracksuit", "price": 150.00, "image": "assets/product-2.jpg"}'>
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-added">Added to Bundle ✓</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="3">
+                    <div class="product-image">
+                        <img src="assets/product-3.jpg" alt="Streetwear">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Retro Red Streetwear</h3>
+                        <p class="product-price">$150.00</p>
+                        <button class="add-to-bundle-btn" data-product='{"id": 3, "title": "Retro Red Streetwear", "price": 150.00, "image": "assets/product-3.jpg"}'>
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-added">Added to Bundle</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="4">
+                    <div class="product-image">
+                        <img src="assets/product-4.jpg" alt="Sportwear Combo">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Urban Sportwear Combo</h3>
+                        <p class="product-price">$150.00</p>
+                        <button class="add-to-bundle-btn" data-product='{"id": 4, "title": "Urban Sportwear Combo", "price": 150.00, "image": "assets/product-4.jpg"}'>
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-added">Added to Bundle</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="5">
+                    <div class="product-image">
+                        <img src="assets/product-5.jpg" alt="Knit & Coat">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Oversized Knit & Coat</h3>
+                        <p class="product-price">$150.00</p>
+                        <button class="add-to-bundle-btn" data-product='{"id": 5, "title": "Oversized Knit & Coat", "price": 150.00, "image": "assets/product-5.jpg"}'>
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-added">Added to Bundle</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="6">
+                    <div class="product-image">
+                        <img src="assets/product-6.jpg" alt="Blazer">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Chic Monochrome Blazer</h3>
+                        <p class="product-price">$150.00</p>
+                        <button class="add-to-bundle-btn" data-product='{"id": 6, "title": "Chic Monochrome Blazer", "price": 150.00, "image": "assets/product-6.jpg"}'>
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-added">Added to Bundle </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bundle Sidebar -->
+            <div class="bundle-sidebar">
+                <div class="bundle-progress">
+                    <div class="progress-header">
+                        <h3>Create a Bundle</h3>
+                        <span class="progress-text">0/3 items selected</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <p class="progress-hint">Add 3+ items to Save 30% off!</p>
+                </div>
+
+                <div class="selected-products">
+                    <div class="empty-state">
+                        <p></p>
+                    </div>
+                </div>
+
+                <div class="bundle-summary">
+                    <div class="discount-info" style="display: none;">
+                        <div class="discount-row">
+                            <span>Bundle Discount (30%)</span>
+                            <span class="discount-amount">-$0.00</span>
+                        </div>
+                    </div>
+                    
+                    <div class="subtotal-row">
+                        <span class="subtotal-label">Subtotal</span>
+                        <span class="subtotal-amount">$0.00</span>
+                    </div>
+
+                    <button class="add-bundle-btn" disabled>
+                        Add Bundle to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
